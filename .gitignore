@@ -1,0 +1,6 @@
+# Installed by the agent harness; the source of truth is the skills repository.
+.agents/skills/
+skills-lock.json
+
+# Temporary agent work; durable documentation belongs under docs/.
+.scratch/
